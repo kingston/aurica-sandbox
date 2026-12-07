@@ -40,7 +40,7 @@
     "consola": "3.4.2",
     "execa": "9.6.1",
     "js-yaml": "4.3.2",
-    "mockttp": "4.6.5",
+    "mockttp": "4.7.0",
     "open": "11.0.0",
     "ora": "9.4.0",
     "proper-lockfile": "4.1.2",
